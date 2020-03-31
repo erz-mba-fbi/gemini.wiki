@@ -1,12 +1,12 @@
 # Apps
 ## Event
-* [Replace Paragraph](../Dokumentation#replace-paragraph)
-* [Search Fremd ID](../Dokumentation#search-fremd-id)
-* [User Domain](../Dokumentation#user-domain)
+* [Replace Paragraph](../wiki/Dokumentation#replace-paragraph)
+* [Search Fremd ID](../wiki/Dokumentation#search-fremd-id)
+* [User Domain](../wiki/Dokumentation#user-domain)
 ## Timer
-* [Reset Workspace Badges](../Dokumentation#reset-workspace-badges)
-* [Unlock User](../Dokumentation#unlock-user)
-* [Merge User](../Dokumentation#merge-user)
+* [Reset Workspace Badges](../wiki/Dokumentation#reset-workspace-badges)
+* [Unlock User](../wiki/Dokumentation#unlock-user)
+* [Merge User](../wiki/Dokumentation#merge-user)
 
 # Replace Paragraph
 Diese App wurde als Event App programmiert. Es soll dazu dienen die einkommenden E-Mail-Kommentare und E-Mail Tasks neu zu formatieren. Bis jetzt kommen die Kommentare und Taskbeschreibungen unformatiert in das Gemini System. Dadurch haben die Texte überflüssige Zeilenabstände und Tabellen, was der Übersicht schadet.
